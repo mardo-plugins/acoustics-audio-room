@@ -1,0 +1,41 @@
+{
+  "api": 1,
+  "id": "mardo.acoustics-audio-room",
+  "name": "Room Acoustics Studio",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Audit room modes, Bonello counts and octave-band decay. Tune absorbers, sum sound levels and copy a print-ready SVG plate offline.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.mdown",
+    "*.txt"
+  ],
+  "permissions": [
+    "clipboard"
+  ],
+  "commands": [
+    {
+      "id": "acoustics-studio",
+      "title": "Acoustics · Open Room Acoustics Studio"
+    },
+    {
+      "id": "acoustics-svg",
+      "title": "Acoustics · Copy studio SVG"
+    },
+    {
+      "id": "acoustics-report",
+      "title": "Acoustics · Copy calculation report"
+    },
+    {
+      "id": "acoustics-csv",
+      "title": "Acoustics · Copy room modes as CSV"
+    },
+    {
+      "id": "acoustics-example",
+      "title": "Acoustics · Copy example block"
+    }
+  ]
+}
